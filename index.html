@@ -16,7 +16,7 @@
 <h2>3a. Importing an item from a link</h2>
 <p>If you paste a shop link, the app opens that page from your phone to read the name, photo and price and prefill the item. The link goes only to the shop you chose; no WishToWear server receives or stores it. The product photo, price and source link stay privately on your device and are not republished. Pose recognition and background removal for shop photos happen on your device.</p>
 <h2>4. Virtual fitting room (AI try-on)</h2>
-<p>In version 0.7.0, the virtual fitting room is available only to testers who unlock it with the dedicated code. Without unlocking it, no photo leaves the device for preview generation. When unlocked and you start a try-on, the person photo and selected item photos are sent over HTTPS to the Hugging Face Space `bardakk00/mywardrobe-fashn-vton` (`https://bardakk00-mywardrobe-fashn-vton.hf.space`) solely to generate the requested preview. In the recommended Prompt mode, a man/woman indication from your profile gender may also be sent, or &quot;neutral&quot; if not set; other modes always send &quot;neutral&quot;. Name, measurements, your whole wardrobe and other profile data are not sent. Nothing is sent without your explicit first-use consent. Hugging Face processes data as service provider under its privacy policy and terms. We do not use sent photos to train models or share them for other purposes. Generated previews are downloaded and stored only on your device.</p>
+<p>In version 0.7.0, the virtual fitting room is available to everyone, with no WishToWear account. No photo leaves the device until you start a try-on and give explicit first-use consent. When you start a try-on, the person photo and selected item photos are sent over HTTPS to the Hugging Face Space `bardakk00/mywardrobe-fashn-vton` (`https://bardakk00-mywardrobe-fashn-vton.hf.space`) solely to generate the requested preview. In the recommended Prompt mode, a man/woman indication from your profile gender may also be sent, or &quot;neutral&quot; if not set; other modes always send &quot;neutral&quot;. Name, measurements, your whole wardrobe and other profile data are not sent. Nothing is sent without your explicit first-use consent. Hugging Face processes data as service provider under its privacy policy and terms. We do not use sent photos to train models or share them for other purposes. Generated previews are downloaded and stored only on your device.</p>
 <p>Optional Hugging Face login: if you connect your account, the access token is stored only in the device secure store and sent to Hugging Face as your request credential. We never see your password and do not store the token on our systems. You can disconnect in the app at any time.</p>
 <h2>5. Device permissions</h2>
 <p>WishToWear asks only for permissions needed by features you use: camera, to photograph items and your base photo; and photos/gallery, to choose existing photos and, if requested, save outfit previews. We do not access location, contacts or microphone. You can revoke permissions in system settings at any time.</p>
@@ -101,11 +101,8 @@
 <p>dello sfondo avvengono sul tuo dispositivo e la foto non viene</p>
 <p>inviata altrove per questa operazione.</p>
 <h2>4. Camerino virtuale (prova dei capi con AI)</h2>
-<p>**Nella versione 0.7.0 il Camerino virtuale è disponibile solo per</p>
-<p>i tester che lo sbloccano con il codice dedicato**: senza sblocco la</p>
-<p>scheda Prova mostra un avviso &quot;in lavorazione&quot; e nessuna foto viene</p>
-<p>inviata fuori dal dispositivo per la generazione di anteprime.</p>
-<p>Quando il Camerino è sbloccato e avvii una prova:</p>
+<p><strong>Nella versione 0.7.0 il Camerino virtuale è disponibile per tutti, senza account WishToWear.</strong> Nessuna foto viene inviata fuori dal dispositivo finché non avvii tu una prova e non dai il consenso esplicito al primo utilizzo.</p>
+<p>Quando avvii una prova:</p>
 <ul>
 <li><strong>Cosa parte:</strong> la foto della persona e le foto dei capi che</li>
 </ul>
@@ -141,7 +138,7 @@
 <p>  sul tuo dispositivo, insieme al tuo armadio. Puoi eliminarla come</p>
 <p>  le altre foto.</p>
 <ul>
-<li><strong>Account Hugging Face opzionale:</strong> se in futuro sceglierai di</li>
+<li><strong>Account Hugging Face opzionale:</strong> se sceglierai di</li>
 </ul>
 <p>  collegare il tuo account Hugging Face (login OAuth opzionale,</p>
 <p>  previsto per aumentare la quota gratuita di generazioni), il token</p>
